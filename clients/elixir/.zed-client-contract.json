@@ -1,0 +1,10 @@
+{
+  "apiSurface": "clients/api-surface.json",
+  "apiSurfaceSha256": "81c5dfba96dd2d5884804905de9761c6293000ca8fd02e1533202e996ec8c5d9",
+  "coordinate": "embedded-alerts/eal-clients",
+  "runtime": "elixir",
+  "schemaId": "https://zpkg.tech/schemas/client-api.schema.json",
+  "schemaVersion": 1,
+  "target": "elixir",
+  "zedTarget": "elixir"
+}
